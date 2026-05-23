@@ -1,0 +1,6 @@
+{
+  "name": "StockBot",
+  "description": "An offline retro CRT-styled chatbot to check spare parts stock levels, supporting monthly spreadsheet imports and maintenance reminders.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
